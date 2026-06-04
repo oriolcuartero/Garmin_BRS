@@ -1,0 +1,36 @@
+<resources>
+
+    <properties>
+        <property id="fcMax" type="number">190</property>
+        <property id="alertThreshold" type="number">30</property>
+        <property id="sportMode" type="number">0</property>
+    </properties>
+
+    <strings>
+        <string id="FcMaxTitle">FC máxima</string>
+        <string id="ThresholdTitle">Umbral alerta BRS</string>
+        <string id="SportTitle">Deporte</string>
+        <string id="Run">Correr</string>
+        <string id="Bike">Ciclismo</string>
+        <string id="Trail">Trail</string>
+        <string id="Indoor">Indoor</string>
+    </strings>
+
+    <settings>
+        <setting propertyKey="@Properties.fcMax" title="@Strings.FcMaxTitle">
+            <settingConfig type="numeric" min="120" max="230" required="true" />
+        </setting>
+        <setting propertyKey="@Properties.alertThreshold" title="@Strings.ThresholdTitle">
+            <settingConfig type="numeric" min="15" max="60" required="true" />
+        </setting>
+        <setting propertyKey="@Properties.sportMode" title="@Strings.SportTitle">
+            <settingConfig type="list" required="true">
+                <listEntry value="0">@Strings.Run</listEntry>
+                <listEntry value="1">@Strings.Bike</listEntry>
+                <listEntry value="2">@Strings.Trail</listEntry>
+                <listEntry value="3">@Strings.Indoor</listEntry>
+            </settingConfig>
+        </setting>
+    </settings>
+
+</resources>

@@ -1,0 +1,87 @@
+<resources>
+
+    <properties>
+        <property id="fcMax" type="number">190</property>
+        <property id="alertThreshold" type="number">32</property>
+        <property id="sportMode" type="number">0</property>
+        <property id="sensitivity" type="float">1.0</property>
+        <property id="ftp" type="number">250</property>
+        <property id="carbBudgetGrams" type="number">220</property>
+        <property id="heatMode" type="number">1</property>
+        <property id="feedbackMode" type="number">0</property>
+    </properties>
+
+    <strings>
+        <string id="FcMaxTitle">FC máxima</string>
+        <string id="ThresholdTitle">Umbral alerta BRS</string>
+        <string id="SportTitle">Deporte</string>
+        <string id="SensitivityTitle">Sensibilidad</string>
+        <string id="FtpTitle">FTP ciclismo</string>
+        <string id="CarbTitle">Reserva energética</string>
+        <string id="HeatTitle">Temperatura</string>
+        <string id="FeedbackTitle">Sensación último entreno</string>
+
+        <string id="Run">Correr</string>
+        <string id="Bike">Ciclismo</string>
+        <string id="Trail">Trail</string>
+        <string id="Indoor">Indoor</string>
+
+        <string id="Cold">Frío</string>
+        <string id="Normal">Normal</string>
+        <string id="Hot">Calor</string>
+
+        <string id="None">Sin feedback</string>
+        <string id="Better">Mejor de lo esperado</string>
+        <string id="Worse">Peor de lo esperado</string>
+    </strings>
+
+    <settings>
+
+        <setting propertyKey="@Properties.fcMax" title="@Strings.FcMaxTitle">
+            <settingConfig type="numeric" min="120" max="230" required="true" />
+        </setting>
+
+        <setting propertyKey="@Properties.alertThreshold" title="@Strings.ThresholdTitle">
+            <settingConfig type="numeric" min="15" max="60" required="true" />
+        </setting>
+
+        <setting propertyKey="@Properties.sportMode" title="@Strings.SportTitle">
+            <settingConfig type="list" required="true">
+                <listEntry value="0">@Strings.Run</listEntry>
+                <listEntry value="1">@Strings.Bike</listEntry>
+                <listEntry value="2">@Strings.Trail</listEntry>
+                <listEntry value="3">@Strings.Indoor</listEntry>
+            </settingConfig>
+        </setting>
+
+        <setting propertyKey="@Properties.sensitivity" title="@Strings.SensitivityTitle">
+            <settingConfig type="numeric" min="0.7" max="1.35" required="true" />
+        </setting>
+
+        <setting propertyKey="@Properties.ftp" title="@Strings.FtpTitle">
+            <settingConfig type="numeric" min="80" max="500" required="true" />
+        </setting>
+
+        <setting propertyKey="@Properties.carbBudgetGrams" title="@Strings.CarbTitle">
+            <settingConfig type="numeric" min="80" max="450" required="true" />
+        </setting>
+
+        <setting propertyKey="@Properties.heatMode" title="@Strings.HeatTitle">
+            <settingConfig type="list" required="true">
+                <listEntry value="0">@Strings.Cold</listEntry>
+                <listEntry value="1">@Strings.Normal</listEntry>
+                <listEntry value="2">@Strings.Hot</listEntry>
+            </settingConfig>
+        </setting>
+
+        <setting propertyKey="@Properties.feedbackMode" title="@Strings.FeedbackTitle">
+            <settingConfig type="list" required="true">
+                <listEntry value="0">@Strings.None</listEntry>
+                <listEntry value="1">@Strings.Better</listEntry>
+                <listEntry value="2">@Strings.Worse</listEntry>
+            </settingConfig>
+        </setting>
+
+    </settings>
+
+</resources>
